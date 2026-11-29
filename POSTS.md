@@ -441,3 +441,13 @@ Pinned comment: Read Luke 2 in Scroll the Catholic Bible (link in bio).
 Mary didn't wait. She hurried over the hills to Elizabeth, and at her greeting the baby leaped for joy. "Blessed are you who believed." 💛
 Pinned comment: Start every day with the readings in Ave Missal (link in bio).
 #Catholic #Luke1 #Visitation #BlessedMother #JoyfulMysteries #BibleVerse #CatholicTikTok
+
+## Day 45a — Hannah's Prayer (1 Samuel 1)
+She knelt at the temple and wept until she had no words left. The priest said, "Go in peace." She went home, and God gave her a son. She named him Samuel, "I asked him of the Lord." 🙏
+Pinned comment: Read 1 Samuel 1 in Scroll the Catholic Bible (link in bio).
+#Catholic #1Samuel1 #Hannah #PrayerWorks #Samuel #BibleVerse #CatholicTikTok
+
+## Day 45b — The Fiery Furnace (Daniel 3)
+The whole crowd bowed to the golden statue. Three young men stayed standing. They were bound and thrown into the fire, and the king looked in and saw four men walking. 🔥
+Pinned comment: Stand firm in prayer every day with Ave – Catholic Prayer Lock (link in bio).
+#Catholic #Daniel3 #FieryFurnace #StandFirm #Faith #BibleVerse #CatholicTikTok

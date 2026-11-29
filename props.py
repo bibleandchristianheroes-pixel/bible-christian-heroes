@@ -2243,3 +2243,67 @@ def belly(cr, J, s=1.0, face=1, size=1.0, color=INK):
     cx = lerp(hx, sx, 0.38) + face * 9 * s * size; cy = lerp(hy, sy, 0.38)
     cr.set_source_rgb(*color)
     cr.save(); cr.translate(cx, cy); cr.scale(15 * s * size, 19 * s * size); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+
+# ---- Day 45: Hannah's prayer / the fiery furnace ----
+GOLD = (0.80, 0.62, 0.22)
+FURNACE_BACK = (0.36, 0.22, 0.15)
+
+def swaddled_baby(cr, x, y, s=1.0, rot=0.0, color=INK):
+    """A swaddled infant held at (x, y): wrapped oval body with a round head at the +x end; rot in degrees."""
+    cr.save(); cr.translate(x, y); cr.rotate(math.radians(rot))
+    cr.set_source_rgb(*color)
+    cr.save(); cr.scale(19 * s, 9.5 * s); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+    cr.arc(20 * s, -2 * s, 7.5 * s, 0, 2 * math.pi); cr.fill()
+    cr.set_source_rgba(*BG, 0.85); cr.set_line_width(1.8 * s)
+    for k in (-8, 0, 8):
+        cr.move_to((k - 3) * s, -8 * s); cr.line_to((k + 3) * s, 8 * s); cr.stroke()
+    cr.restore()
+
+def gold_statue(cr, x, gy, h=190, color=GOLD):
+    """The king's golden image: a stepped pedestal and a tall rigid figure with arms at its sides."""
+    cr.set_source_rgb(*color)
+    cr.rectangle(x - 46, gy - 22, 92, 22); cr.fill()
+    cr.rectangle(x - 34, gy - 44, 68, 24); cr.fill()
+    top = gy - h; body_b = gy - 44
+    cr.move_to(x - 20, body_b); cr.line_to(x - 14, top + 46); cr.line_to(x - 24, top + 34)
+    cr.line_to(x - 20, top + 26); cr.line_to(x + 20, top + 26); cr.line_to(x + 24, top + 34)
+    cr.line_to(x + 14, top + 46); cr.line_to(x + 20, body_b); cr.close_path(); cr.fill()
+    cr.save(); cr.translate(x, top + 12); cr.scale(11, 13); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+    cr.move_to(x - 11, top + 2); cr.line_to(x - 8, top - 12); cr.line_to(x - 2, top - 2); cr.line_to(x + 3, top - 14)
+    cr.line_to(x + 7, top - 2); cr.line_to(x + 11, top - 10); cr.line_to(x + 11, top + 2); cr.close_path(); cr.fill()
+    cr.set_source_rgba(1, 0.92, 0.6, 0.6); cr.set_line_width(3)
+    cr.move_to(x - 8, top + 34); cr.line_to(x - 5, body_b - 4); cr.stroke()
+
+def furnace_back(cr, x0, x1, gy, h, t, heat=1.0):
+    """Cutaway furnace: dark brick interior with a glowing fire wall; draw figures after, then furnace_front."""
+    cr.set_source_rgb(*FURNACE_BACK); cr.rectangle(x0, gy - h, x1 - x0, h); cr.fill()
+    g = cairo.LinearGradient(0, gy, 0, gy - h)
+    g.add_color_stop_rgba(0, 1, 0.55, 0.18, 0.75 * heat); g.add_color_stop_rgba(1, 1, 0.55, 0.18, 0.1 * heat)
+    cr.set_source(g); cr.rectangle(x0, gy - h, x1 - x0, h); cr.fill()
+    cr.set_source_rgba(0, 0, 0, 0.25); cr.set_line_width(2)
+    for r in range(int(h // 34)):
+        yy = gy - (r + 1) * 34
+        cr.move_to(x0, yy); cr.line_to(x1, yy); cr.stroke()
+        off = 0 if r % 2 else 30
+        for xx in range(int(x0 + off), int(x1), 60):
+            cr.move_to(xx, yy); cr.line_to(xx, yy + 34); cr.stroke()
+    n = int((x1 - x0) // 52)
+    for k in range(n):
+        flames(cr, x0 + 30 + k * (x1 - x0 - 60) / max(1, n - 1), gy, h * (0.35 + 0.45 * heat), t, w=1.1, seed=k * 2.3)
+
+def furnace_front(cr, x0, x1, gy, h, t, heat=1.0, wall=18):
+    """Side walls, a domed roof with a chimney, and low flames in front of anyone inside."""
+    n = int((x1 - x0) // 70)
+    for k in range(n):
+        flames(cr, x0 + 40 + k * (x1 - x0 - 80) / max(1, n - 1), gy, 30 + 40 * heat, t * 1.1, w=0.8, seed=k * 1.9 + 7)
+    cr.set_source_rgb(*INK)
+    cr.rectangle(x0 - wall, gy - h, wall, h); cr.fill()
+    cr.rectangle(x1, gy - h, wall, h); cr.fill()
+    cr.move_to(x0 - wall - 8, gy - h); cr.curve_to(x0, gy - h - 60, x1, gy - h - 60, x1 + wall + 8, gy - h)
+    cr.close_path(); cr.fill()
+    cx = (x0 + x1) / 2 + 60
+    cr.rectangle(cx - 20, gy - h - 92, 40, 50); cr.fill()
+    for k in range(3):
+        u = ((t * 0.5) + k / 3) % 1
+        cr.set_source_rgba(*SOFT, 0.5 * (1 - u))
+        cr.arc(cx + 10 * math.sin(t + k), gy - h - 100 - 60 * u, 9 + 10 * u, 0, 2 * math.pi); cr.fill()
