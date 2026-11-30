@@ -2307,3 +2307,89 @@ def furnace_front(cr, x0, x1, gy, h, t, heat=1.0, wall=18):
         u = ((t * 0.5) + k / 3) % 1
         cr.set_source_rgba(*SOFT, 0.5 * (1 - u))
         cr.arc(cx + 10 * math.sin(t + k), gy - h - 100 - 60 * u, 9 + 10 * u, 0, 2 * math.pi); cr.fill()
+
+# ---- props added for Day 46 (Gideon's three hundred, Isaiah's call) ----
+def rams_horn(cr, x, y, ang=0.0, s=1.0, face=1, color=INK):
+    """Curved ram's-horn trumpet held at its mouthpiece (x, y); the bell flares toward `face` and curls up.
+    ang (degrees) tilts it: negative = bell raised. Returns the bell point."""
+    cr.save(); cr.translate(x, y); cr.scale(face, 1); cr.rotate(math.radians(ang)); cr.scale(s, s); cr.set_source_rgb(*color)
+    cr.move_to(0, -2.5); cr.curve_to(18, -6, 34, -16, 46, -30)
+    cr.line_to(58, -26); cr.curve_to(52, -18, 46, -6, 40, 2)
+    cr.curve_to(28, 8, 12, 5, 0, 2.5); cr.close_path(); cr.fill()
+    cr.restore()
+    a = math.radians(ang); bx, by = 52 * s, -28 * s
+    return (x + face * (bx * math.cos(a) - by * math.sin(a)), y + bx * math.sin(a) + by * math.cos(a))
+
+def stream_bank(cr, x0, x1, gy, t, color=WATER_C):
+    """A wider, tinted stream cut into the ground line from x0 to x1, with gently moving ripples."""
+    cr.set_source_rgb(*BG); cr.rectangle(x0, gy - 3, x1 - x0, 8); cr.fill()
+    cr.set_source_rgba(*color, 0.55)
+    cr.move_to(x0, gy); cr.curve_to(x0 + 14, gy + 2, x0 + 20, gy + 16, x0 + 40, gy + 18)
+    cr.line_to(x1 - 40, gy + 18); cr.curve_to(x1 - 20, gy + 16, x1 - 14, gy + 2, x1, gy); cr.close_path(); cr.fill()
+    cr.set_source_rgb(*INK); cr.set_line_width(3)
+    cr.move_to(x0 - 10, gy); cr.curve_to(x0 + 14, gy + 2, x0 + 20, gy + 16, x0 + 40, gy + 18)
+    cr.line_to(x1 - 40, gy + 18); cr.curve_to(x1 - 20, gy + 16, x1 - 14, gy + 2, x1 + 10, gy); cr.stroke()
+    cr.set_line_width(2)
+    n = max(2, int((x1 - x0) // 90))
+    for k in range(n):
+        xx = x0 + 40 + ((k * (x1 - x0 - 80) / n) + t * 14) % (x1 - x0 - 100)
+        cr.move_to(xx, gy + 8); cr.curve_to(xx + 7, gy + 4, xx + 14, gy + 4, xx + 21, gy + 8); cr.stroke()
+
+def tent(cr, x, gy, w=120, h=80, color=INK):
+    """Simple ridge tent seen from the end, door flap open."""
+    cr.set_source_rgb(*color)
+    cr.move_to(x - w / 2, gy); cr.line_to(x, gy - h); cr.line_to(x + w / 2, gy); cr.close_path(); cr.fill()
+    cr.set_source_rgb(*BG); cr.move_to(x - w * 0.12, gy); cr.line_to(x, gy - h * 0.5); cr.line_to(x + w * 0.12, gy); cr.close_path(); cr.fill()
+    cr.set_source_rgb(*color); cr.set_line_width(3); cr.move_to(x, gy - h); cr.line_to(x, gy - h - 12); cr.stroke()
+
+def tremble(t, amount=1.0, f=23.0):
+    """Small horizontal shake offset (pixels) for a frightened figure."""
+    return amount * 3.0 * math.sin(t * f) + amount * 1.5 * math.sin(t * f * 1.7 + 1)
+
+def altar_coals(cr, x, gy, t, w=96, h=70, glow=1.0):
+    """Stone altar block with glowing coals on top; returns the top-centre point (where coals sit)."""
+    cr.set_source_rgb(*STONE); cr.rectangle(x - w / 2, gy - h, w, h); cr.fill()
+    cr.set_source_rgb(*INK); cr.rectangle(x - w / 2 - 6, gy - h - 8, w + 12, 10); cr.fill()
+    cr.rectangle(x - w / 2 - 6, gy - 8, w + 12, 8); cr.fill()
+    for k in range(5):
+        cx = x - w * 0.34 + k * w * 0.17; cy = gy - h - 12 - 3 * (k % 2)
+        a = 0.6 + 0.4 * math.sin(t * 5 + k * 1.3)
+        cr.set_source_rgba(1.0, 0.45 + 0.2 * a, 0.15, 0.95 * glow); cr.arc(cx, cy, 7, 0, 2 * math.pi); cr.fill()
+    flames(cr, x, gy - h - 8, 26 * glow, t, w=0.7, seed=3)
+    return (x, gy - h - 14)
+
+def burning_coal(cr, x, y, t, amount=1.0):
+    """A single live coal (held in tongs or touching lips)."""
+    if amount <= 0: return
+    warm_glow(cr, x, y, 40, 0.8 * amount)
+    a = 0.7 + 0.3 * math.sin(t * 9)
+    cr.set_source_rgba(1.0, 0.42 + 0.25 * a, 0.12, amount); cr.arc(x, y, 6.5, 0, 2 * math.pi); cr.fill()
+
+def tongs(cr, hx, hy, tx, ty, color=INK):
+    """Two thin arms from a hand (hx, hy) to a tip (tx, ty)."""
+    dx, dy = tx - hx, ty - hy; L = math.hypot(dx, dy) or 1; nx, ny = -dy / L, dx / L
+    cr.set_source_rgb(*color); cr.set_line_width(2.5)
+    for d in (-1, 1):
+        cr.move_to(hx, hy); cr.line_to((hx + tx) / 2 + d * 3 * nx, (hy + ty) / 2 + d * 3 * ny); cr.line_to(tx + d * 4 * nx, ty + d * 4 * ny); cr.stroke()
+
+def smoke_cloud(cr, x, y, t, amount=1.0, w=260, n=7):
+    """Slow soft smoke filling a space (the house was filled with smoke)."""
+    if amount <= 0: return
+    for k in range(n):
+        u = ((t * 0.12) + k / n) % 1.0
+        cx = x + (k - n / 2) * w / n + 18 * math.sin(t * 0.6 + k)
+        cy = y - 50 * u
+        cr.set_source_rgba(*SOFT, 0.18 * amount * math.sin(math.pi * u))
+        cr.arc(cx, cy, 34 + 20 * u, 0, 2 * math.pi); cr.fill()
+
+def throne_dais(cr, x, gy, w=180, steps=3, step_h=12, color=STONE):
+    """Stepped platform centred at x; returns the top height (y) to set a throne on."""
+    cr.set_source_rgb(*color)
+    for k in range(steps):
+        ww = w - k * 34
+        cr.rectangle(x - ww / 2, gy - (k + 1) * step_h, ww, step_h); cr.fill()
+    cr.set_source_rgb(*INK); cr.set_line_width(2)
+    for k in range(steps):
+        ww = w - k * 34; yy = gy - (k + 1) * step_h
+        cr.move_to(x - ww / 2, yy); cr.line_to(x + ww / 2, yy); cr.stroke()
+    return gy - steps * step_h

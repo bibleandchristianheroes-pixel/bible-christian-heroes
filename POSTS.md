@@ -451,3 +451,13 @@ Pinned comment: Read 1 Samuel 1 in Scroll the Catholic Bible (link in bio).
 The whole crowd bowed to the golden statue. Three young men stayed standing. They were bound and thrown into the fire, and the king looked in and saw four men walking. 🔥
 Pinned comment: Stand firm in prayer every day with Ave – Catholic Prayer Lock (link in bio).
 #Catholic #Daniel3 #FieryFurnace #StandFirm #Faith #BibleVerse #CatholicTikTok
+
+## Day 46a — Gideon's Three Hundred (Judges 7)
+Thirty-two thousand came. The fearful went home. Most knelt and drank with their faces in the stream. Three hundred lapped from the hand, eyes up, and God said, "By these I will free you." 📯
+Pinned comment: Read Judges 7 in Scroll the Catholic Bible (link in bio).
+#Catholic #Judges7 #Gideon #TrustInGod #FaithOverFear #BibleVerse #CatholicTikTok
+
+## Day 46b — Here I Am, Send Me (Isaiah 6)
+He saw the Lord's glory and fell on his face: "Woe to me!" A seraph touched his lips with a burning coal, and his sin was taken away. Then the Lord asked, "Whom shall I send?" "Here I am. Send me." 🔥
+Pinned comment: Start every day with the readings in Ave Missal (link in bio).
+#Catholic #Isaiah6 #HereIAm #SendMe #Vocation #BibleVerse #CatholicTikTok

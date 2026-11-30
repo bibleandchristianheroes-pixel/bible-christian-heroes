@@ -455,19 +455,19 @@
       "day": "45b",
       "title": "The Fiery Furnace",
       "refs": "Daniel 3:18, 3:21, 3:92"
+    },
+    {
+      "day": "46a",
+      "title": "Gideon's Three Hundred",
+      "refs": "Judges 7:3, 7:6, 7:7"
+    },
+    {
+      "day": "46b",
+      "title": "Here I Am, Send Me",
+      "refs": "Isaiah 6:5, 6:7, 6:8"
     }
   ],
   "queue": [
-    {
-      "title": "Gideon's Three Hundred",
-      "refs": "Judges 7:3, 7:6, 7:7",
-      "idea": "the fearful go home / most kneel to drink / the few who lap from the hand are chosen"
-    },
-    {
-      "title": "Here I Am, Send Me",
-      "refs": "Isaiah 6:5, 6:7, 6:8",
-      "idea": "one hides his face / one turns away / one, his lips touched by the coal, steps forward"
-    },
     {
       "title": "Watch and Pray",
       "refs": "Matthew 26:40, 26:41, 26:41",
@@ -567,6 +567,16 @@
       "title": "Samuel Anoints David",
       "refs": "1 Samuel 16:7, 16:11, 16:13",
       "idea": "tall brothers passed over / the youngest called in from the sheep / the horn of oil poured on his head (JSON book name 'I Samuel')"
+    },
+    {
+      "title": "The Bronze Serpent",
+      "refs": "Numbers 21:6, 21:8, 21:9",
+      "idea": "three bitten in the camp / one turns away, one looks at his wound / one looks up at the bronze serpent on the pole and lives"
+    },
+    {
+      "title": "Naaman in the Jordan",
+      "refs": "II Kings 5:11, 5:14, 5:14",
+      "idea": "Naaman storms off in anger / goes down but stops after a few dips / washes seven times and his flesh is made clean (water, ripples; JSON book name is 'II Kings')"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",
