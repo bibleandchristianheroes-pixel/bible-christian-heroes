@@ -461,3 +461,13 @@ Pinned comment: Read Judges 7 in Scroll the Catholic Bible (link in bio).
 He saw the Lord's glory and fell on his face: "Woe to me!" A seraph touched his lips with a burning coal, and his sin was taken away. Then the Lord asked, "Whom shall I send?" "Here I am. Send me." 🔥
 Pinned comment: Start every day with the readings in Ave Missal (link in bio).
 #Catholic #Isaiah6 #HereIAm #SendMe #Vocation #BibleVerse #CatholicTikTok
+
+## Day 47a — Watch and Pray (Matthew 26)
+One hour in the garden. One lay down and slept. One fought his heavy eyes and lost. One got up on his knees and kept watch with the Lord. 🌙
+Pinned comment: Keep watch in prayer every day with Ave – Catholic Prayer Lock (link in bio).
+#Catholic #Matthew26 #Gethsemane #WatchAndPray #HolyHour #BibleVerse #CatholicTikTok
+
+## Day 47b — Seventy Times Seven (Matthew 18)
+Shoved again, and again he said sorry. One shoved back. One kept count and walked away at seven. One kicked the count away and embraced his brother. 🤝
+Pinned comment: Read Matthew 18 in Scroll the Catholic Bible (link in bio).
+#Catholic #Matthew18 #Forgiveness #SeventyTimesSeven #Mercy #BibleVerse #CatholicTikTok

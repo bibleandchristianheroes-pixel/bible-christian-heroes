@@ -465,19 +465,19 @@
       "day": "46b",
       "title": "Here I Am, Send Me",
       "refs": "Isaiah 6:5, 6:7, 6:8"
+    },
+    {
+      "day": "47a",
+      "title": "Watch and Pray",
+      "refs": "Matthew 26:40, 26:41, 26:41"
+    },
+    {
+      "day": "47b",
+      "title": "Seventy Times Seven",
+      "refs": "Romans 12:17, Matthew 18:21, 18:22"
     }
   ],
   "queue": [
-    {
-      "title": "Watch and Pray",
-      "refs": "Matthew 26:40, 26:41, 26:41",
-      "idea": "three disciples in the garden / one sleeps, one nods off / one keeps watch and prays (lamp, olive_tree)"
-    },
-    {
-      "title": "Seventy Times Seven",
-      "refs": "Matthew 18:21, 18:22",
-      "idea": "a man keeps getting bumped/wronged / one shoves back, one walks off counting on his fingers / one forgives again and again"
-    },
     {
       "title": "A Soft Answer",
       "refs": "Proverbs 15:1, 15:1, 15:1",
@@ -577,6 +577,16 @@
       "title": "Naaman in the Jordan",
       "refs": "II Kings 5:11, 5:14, 5:14",
       "idea": "Naaman storms off in anger / goes down but stops after a few dips / washes seven times and his flesh is made clean (water, ripples; JSON book name is 'II Kings')"
+    },
+    {
+      "title": "Elijah on Mount Carmel",
+      "refs": "1 Kings 18:21, 18:26, 18:38",
+      "idea": "three altars on the mountain / one crowd limps between two sides, one shouts to Baal all day and nothing happens / Elijah prays once and fire falls (altar_coals, fire; JSON book name 'I Kings')"
+    },
+    {
+      "title": "Joshua's Choice",
+      "refs": "Joshua 24:15, 24:15, 24:15",
+      "idea": "three households at a crossroads with idols / one turns to the idols, one wavers between / one stands with his family: 'as for me and my house, we will serve the Lord' (small_house, gold_statue)"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",
