@@ -471,3 +471,13 @@ Pinned comment: Keep watch in prayer every day with Ave – Catholic Prayer Lock
 Shoved again, and again he said sorry. One shoved back. One kept count and walked away at seven. One kicked the count away and embraced his brother. 🤝
 Pinned comment: Read Matthew 18 in Scroll the Catholic Bible (link in bio).
 #Catholic #Matthew18 #Forgiveness #SeventyTimesSeven #Mercy #BibleVerse #CatholicTikTok
+
+## Day 48a — A Soft Answer (Proverbs 15)
+He came in shouting. One shouted back and it only got louder. One stormed off and the sun went down on it. One answered gently, and the anger fell away. 🕊️
+Pinned comment: Read Proverbs 15 in Scroll the Catholic Bible (link in bio).
+#Catholic #Proverbs15 #SoftAnswer #Peacemaker #Gentleness #BibleVerse #CatholicTikTok
+
+## Day 48b — Cast Your Cares (1 Peter 5)
+Same heavy load, same hill. One sank under it. One dragged it, inch by inch. One carried it to the cross, set it down, and walked on light. ✝️
+Pinned comment: Bring your cares to the Lord each morning with Ave Missal (link in bio).
+#Catholic #1Peter5 #CastYourCares #Trust #TheCross #BibleVerse #CatholicTikTok

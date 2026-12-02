@@ -475,19 +475,19 @@
       "day": "47b",
       "title": "Seventy Times Seven",
       "refs": "Romans 12:17, Matthew 18:21, 18:22"
+    },
+    {
+      "day": "48a",
+      "title": "A Soft Answer",
+      "refs": "Proverbs 15:1, Ephesians 4:26, Proverbs 15:1"
+    },
+    {
+      "day": "48b",
+      "title": "Cast Your Cares",
+      "refs": "Psalm 37:5, Psalm 37:7, 1 Peter 5:7"
     }
   ],
   "queue": [
-    {
-      "title": "A Soft Answer",
-      "refs": "Proverbs 15:1, 15:1, 15:1",
-      "idea": "an angry man shouts at three people / one shouts back and the fight grows, one storms off / one answers gently and the anger falls away"
-    },
-    {
-      "title": "Cast Your Cares",
-      "refs": "1 Peter 5:7",
-      "idea": "three people carry heavy burdens up a hill / one drops under it, one drags it / one lays it at the cross and walks on light"
-    },
     {
       "title": "The Mote and the Beam",
       "refs": "Matthew 7:3, 7:4, 7:5",
@@ -587,6 +587,16 @@
       "title": "Joshua's Choice",
       "refs": "Joshua 24:15, 24:15, 24:15",
       "idea": "three households at a crossroads with idols / one turns to the idols, one wavers between / one stands with his family: 'as for me and my house, we will serve the Lord' (small_house, gold_statue)"
+    },
+    {
+      "title": "A Small Fire",
+      "refs": "James 3:5, 3:8, 3:10",
+      "idea": "three people speak to a neighbour / one's word sets a small fire that spreads across a field, one bites his tongue too late / one speaks a blessing and a seedling grows between them (flames, sprout)"
+    },
+    {
+      "title": "The Lamp at My Feet",
+      "refs": "Psalm 118:105",
+      "idea": "three travellers at night on a rocky path / one walks without a lamp and stumbles, one's lamp goes out / one lifts the lamp and every step is lit (lamp, darkness; CPDV Psalm 118 = Hebrew 119)"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",

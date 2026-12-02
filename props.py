@@ -2393,3 +2393,15 @@ def throne_dais(cr, x, gy, w=180, steps=3, step_h=12, color=STONE):
         ww = w - k * 34; yy = gy - (k + 1) * step_h
         cr.move_to(x - ww / 2, yy); cr.line_to(x + ww / 2, yy); cr.stroke()
     return gy - steps * step_h
+
+def soft_hill(cr, x0, x1, gy, h=110, slope=200, color=(0.80, 0.77, 0.71)):
+    """A smooth, flat-topped hill in a faded tone, for figures to climb (stand on it with rock_y(x, x0, x1, gy, h, slope)).
+    Returns (top_y, plateau_x0, plateau_x1)."""
+    cr.set_source_rgb(*color)
+    cr.move_to(x0, gy + 2)
+    n = 60
+    for k in range(n + 1):
+        x = x0 + (x1 - x0) * k / n
+        cr.line_to(x, rock_y(x, x0, x1, gy, h, slope))
+    cr.line_to(x1, gy + 2); cr.close_path(); cr.fill()
+    return gy - h, x0 + slope, x1 - slope
