@@ -2405,3 +2405,52 @@ def soft_hill(cr, x0, x1, gy, h=110, slope=200, color=(0.80, 0.77, 0.71)):
         cr.line_to(x, rock_y(x, x0, x1, gy, h, slope))
     cr.line_to(x1, gy + 2); cr.close_path(); cr.fill()
     return gy - h, x0 + slope, x1 - slope
+
+
+# ---- Day 49 props ----
+def eye_point(J, face=1, s=1.0):
+    """Where the eye would be on a draw_figure head (front of the head, a little high)."""
+    hx, hy = J["head"]
+    return hx + face * 9 * s, hy - 2 * s
+
+def plank(cr, cx, cy, ang=0.0, L=170, w=13, color=(0.36, 0.27, 0.18)):
+    """A long wooden board centred at (cx, cy), rotated ang radians (0 = horizontal). Grain lines, no text."""
+    cr.save(); cr.translate(cx, cy); cr.rotate(ang)
+    cr.set_source_rgb(*color); cr.rectangle(-L / 2, -w / 2, L, w); cr.fill()
+    cr.set_source_rgba(*BG, 0.35); cr.set_line_width(1.5)
+    cr.move_to(-L / 2 + 10, -1.5); cr.line_to(L / 2 - 30, -1.5); cr.stroke()
+    cr.move_to(-L / 2 + 40, 2.5); cr.line_to(L / 2 - 8, 2.5); cr.stroke()
+    cr.restore()
+
+def splinter(cr, x, y, ang=-0.5, L=16, alpha=1.0, color=(0.36, 0.27, 0.18)):
+    """A tiny sliver of wood sticking out at (x, y)."""
+    if alpha <= 0: return
+    cr.save(); cr.translate(x, y); cr.rotate(ang)
+    cr.set_source_rgba(*color, alpha); cr.set_line_width(4); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+    cr.move_to(0, 0); cr.line_to(L, 0); cr.stroke(); cr.restore()
+
+def scoffer_laugh(cr, x, y, t, amount=1.0, face=1):
+    """Short jagged jeering marks bursting from a mouth at (x, y) (wordless mockery)."""
+    if amount <= 0: return
+    cr.set_source_rgba(*SOFT, 0.95 * amount); cr.set_line_width(3); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+    for k in range(3):
+        ph = (t * 2.2 + k / 3.0) % 1.0
+        d = 16 + 34 * ph; a = math.radians(-35 + 30 * k)
+        bx, by = x + face * d * math.cos(a), y + d * math.sin(a)
+        cr.move_to(bx, by); cr.line_to(bx + face * 6, by - 6); cr.line_to(bx + face * 12, by); cr.line_to(bx + face * 18, by - 6)
+        cr.stroke()
+
+def chaff(cr, x0, y0, ph, t, amount=1.0, n=40, seed=7):
+    """Dust and chaff blown left to right across the panel by the wind (Psalm 1:4)."""
+    if amount <= 0: return
+    import random
+    rnd = random.Random(seed)
+    for k in range(n):
+        sp = 260 + rnd.random() * 220; yy = y0 + ph * (0.35 + 0.55 * rnd.random())
+        xx = (x0 + rnd.random() * W + t * sp) % (W + 200) - 100
+        yy += 14 * math.sin(t * 3 + k)
+        cr.set_source_rgba(*SOFT, 0.8 * amount)
+        if k % 3 == 0:
+            cr.set_line_width(2.5); cr.move_to(xx, yy); cr.line_to(xx + 14, yy - 3); cr.stroke()
+        else:
+            cr.arc(xx, yy, 2.2 + (k % 4), 0, 2 * math.pi); cr.fill()

@@ -481,3 +481,13 @@ Pinned comment: Read Proverbs 15 in Scroll the Catholic Bible (link in bio).
 Same heavy load, same hill. One sank under it. One dragged it, inch by inch. One carried it to the cross, set it down, and walked on light. ✝️
 Pinned comment: Bring your cares to the Lord each morning with Ave Missal (link in bio).
 #Catholic #1Peter5 #CastYourCares #Trust #TheCross #BibleVerse #CatholicTikTok
+
+## Day 49a — The Splinter and the Board (Matthew 7)
+He spotted the splinter in his brother's eye right away. One pointed at it. One reached for it and knocked his brother flat with the board in his own eye. One pulled out his own board first, then gently helped. 🪵
+Pinned comment: Read Matthew 7 in Scroll the Catholic Bible (link in bio).
+#Catholic #Matthew7 #JudgeNot #Humility #SermonOnTheMount #BibleVerse #CatholicTikTok
+
+## Day 49b — Blessed Is the Man (Psalm 1)
+Same road, same mockers on the bench. One got up and followed them. One sat down and laughed along until the wind blew it all away. One kept walking, sat by the water with the Word, and the bare tree beside him bore fruit. 🌳
+Pinned comment: Meditate on His law day and night with Ave – Catholic Prayer Lock (link in bio).
+#Catholic #Psalm1 #BlessedIsTheMan #TreeByTheWater #Scripture #BibleVerse #CatholicTikTok

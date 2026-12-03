@@ -485,19 +485,19 @@
       "day": "48b",
       "title": "Cast Your Cares",
       "refs": "Psalm 37:5, Psalm 37:7, 1 Peter 5:7"
+    },
+    {
+      "day": "49a",
+      "title": "The Mote and the Beam",
+      "refs": "Matthew 7:3, 7:4, 7:5"
+    },
+    {
+      "day": "49b",
+      "title": "Blessed Is the Man",
+      "refs": "Psalm 1:1, 1:4, 1:3"
     }
   ],
   "queue": [
-    {
-      "title": "The Mote and the Beam",
-      "refs": "Matthew 7:3, 7:4, 7:5",
-      "idea": "three people point at a neighbour's speck / one with a beam on his shoulder keeps pointing / one removes his own beam first, then helps"
-    },
-    {
-      "title": "Blessed Is the Man",
-      "refs": "Psalm 1:1, 1:1, 1:3",
-      "idea": "three men pass a group of scoffers / one stops and joins them, one sits down with them / one walks on to the stream and grows like a tree planted by running waters"
-    },
     {
       "title": "Two Masters",
       "refs": "Matthew 6:24, 6:24, 6:24",
@@ -597,6 +597,21 @@
       "title": "The Lamp at My Feet",
       "refs": "Psalm 118:105",
       "idea": "three travellers at night on a rocky path / one walks without a lamp and stumbles, one's lamp goes out / one lifts the lamp and every step is lit (lamp, darkness; CPDV Psalm 118 = Hebrew 119)"
+    },
+    {
+      "title": "The Sluggard's Field",
+      "refs": "Proverbs 24:30, 24:33, 24:34",
+      "idea": "three farmers at dawn / one rolls over and sleeps while thorns grow, one starts then naps / one works and the field ripens (thornbush, wheat)"
+    },
+    {
+      "title": "A Cheerful Giver",
+      "refs": "2 Corinthians 9:6, 9:7, 9:7",
+      "idea": "three people at the offertory box / one walks past with a full bag, one drops a coin with a scowl / one gives with open hands and a little bow (offertory_box, coin_bag)"
+    },
+    {
+      "title": "Bear One Another's Burdens",
+      "refs": "Galatians 6:2, 6:5, 6:9",
+      "idea": "a traveller collapses under a load on the road / one steps around him, one lifts it for a moment then drops it / one shoulders half and they walk on together (burden)"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",
