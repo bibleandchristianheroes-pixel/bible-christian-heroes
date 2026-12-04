@@ -495,19 +495,19 @@
       "day": "49b",
       "title": "Blessed Is the Man",
       "refs": "Psalm 1:1, 1:4, 1:3"
+    },
+    {
+      "day": "50a",
+      "title": "Two Masters",
+      "refs": "Matthew 6:19, 6:24, 6:33"
+    },
+    {
+      "day": "50b",
+      "title": "Jairus' Daughter",
+      "refs": "Mark 5:35, 5:36, 5:41"
     }
   ],
   "queue": [
-    {
-      "title": "Two Masters",
-      "refs": "Matthew 6:24, 6:24, 6:24",
-      "idea": "a man pulled between a coin bag and a cross / one clutches the bag, one tries to hold both and drops both / one lets the bag go and follows"
-    },
-    {
-      "title": "Jairus' Daughter",
-      "refs": "Mark 5:23, 5:36, 5:41",
-      "idea": "a father begs at Jesus' feet / mourners shake their heads, 'do not be afraid, only believe' / Jesus takes the girl's hand and she stands (bed or mat prop)"
-    },
     {
       "title": "Elijah Under the Juniper Tree",
       "refs": "1 Kings 19:4, 19:5, 19:8",
@@ -612,6 +612,16 @@
       "title": "Bear One Another's Burdens",
       "refs": "Galatians 6:2, 6:5, 6:9",
       "idea": "a traveller collapses under a load on the road / one steps around him, one lifts it for a moment then drops it / one shoulders half and they walk on together (burden)"
+    },
+    {
+      "title": "The Leaven",
+      "refs": "Matthew 13:33, Luke 13:20, Luke 13:21",
+      "idea": "three women with the same lump of dough / one leaves out the leaven and it stays flat, one hides it but snatches it back / one works it in, waits, and the dough rises to fill the bowl (bowl, loaf props)"
+    },
+    {
+      "title": "Moses' Raised Hands",
+      "refs": "Exodus 17:11, 17:12, 17:13",
+      "idea": "a battle in the valley below a hill / one man raises his hands alone and lets them fall, one gives up and sits / two friends set a stone under him and hold up his arms till sunset, and the battle turns (rock_mound, sun props)"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",

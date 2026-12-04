@@ -1597,7 +1597,7 @@ def door_frame_lit(cr, x, gy, open_=0.0, light=0.0, w=78, h=165):
 # ---- Day 29: healing through the roof / let the children come ----
 INTERIOR = (0.875, 0.845, 0.785)
 
-def cutaway_house(cr, x0, x1, gy, h=200, door=(0, 0), hole=None, open_=0.0, slab=16, wall=12):
+def cutaway_house(cr, x0, x1, gy, h=200, door=(0, 0), hole=None, open_=0.0, slab=16, wall=12, door_h=150):
     """Flat-roofed house drawn as a cutaway (interior visible). door=(dx0, dx1) gap in the left wall
     (absolute x; (0,0) = none). hole=(hx0, hx1): roof section that opens from its centre, open_ 0..1.
     Returns roof top y. Draw anything 'behind' the house before calling, anything inside after."""
@@ -1607,7 +1607,7 @@ def cutaway_house(cr, x0, x1, gy, h=200, door=(0, 0), hole=None, open_=0.0, slab
     # walls
     dx0, dx1 = door
     if dx1 > dx0:
-        cr.rectangle(x0, ry, wall, h - 150); cr.fill()      # wall above the door (door 150 high)
+        cr.rectangle(x0, ry, wall, h - door_h); cr.fill()   # wall above the door (door_h high)
     else:
         cr.rectangle(x0, ry, wall, h); cr.fill()
     cr.rectangle(x1 - wall, ry, wall, h); cr.fill()
@@ -2454,3 +2454,13 @@ def chaff(cr, x0, y0, ph, t, amount=1.0, n=40, seed=7):
             cr.set_line_width(2.5); cr.move_to(xx, yy); cr.line_to(xx + 14, yy - 3); cr.stroke()
         else:
             cr.arc(xx, yy, 2.2 + (k % 4), 0, 2 * math.pi); cr.fill()
+
+def moth(cr, x, y, t, s=1.0, alpha=1.0, color=INK):
+    """Tiny fluttering moth (treasures on earth: 'where rust and moth consume'). (x, y) = body centre."""
+    if alpha <= 0: return
+    f = 0.35 + 0.65 * abs(math.sin(t * 15))
+    cr.set_source_rgba(*color, alpha)
+    for sd in (-1, 1):
+        cr.move_to(x, y); cr.curve_to(x + sd * 9 * s, y - 10 * s * f, x + sd * 15 * s, y - 3 * s * f, x + sd * 4 * s, y + 2 * s)
+        cr.close_path(); cr.fill()
+    cr.save(); cr.translate(x, y); cr.scale(2.2 * s, 4.5 * s); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()

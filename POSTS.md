@@ -491,3 +491,13 @@ Pinned comment: Read Matthew 7 in Scroll the Catholic Bible (link in bio).
 Same road, same mockers on the bench. One got up and followed them. One sat down and laughed along until the wind blew it all away. One kept walking, sat by the water with the Word, and the bare tree beside him bore fruit. 🌳
 Pinned comment: Meditate on His law day and night with Ave – Catholic Prayer Lock (link in bio).
 #Catholic #Psalm1 #BlessedIsTheMan #TreeByTheWater #Scripture #BibleVerse #CatholicTikTok
+
+## Day 50a — Two Masters (Matthew 6)
+Same bag of gold, same cross ahead. One hugged the gold and sat down with it while the moths came. One tried to carry both and got nowhere. One set it down, walked to the cross and knelt. ✝️
+Pinned comment: Read Matthew 6 in Scroll the Catholic Bible (link in bio).
+#Catholic #Matthew6 #TwoMasters #SeekFirst #TreasureInHeaven #BibleVerse #CatholicTikTok
+
+## Day 50b — Jairus' Daughter (Mark 5)
+He begged Jesus to come. Then the news: "Your daughter is dead." One father went home to weep. One heard "Do not be afraid. You need only believe" and walked on with Him. And one saw Jesus take her by the hand: "Little girl, arise." 🕊️
+Pinned comment: Start every day with the Gospel in Ave Missal (link in bio).
+#Catholic #Mark5 #JairusDaughter #OnlyBelieve #TalithaKoumi #BibleVerse #CatholicTikTok
