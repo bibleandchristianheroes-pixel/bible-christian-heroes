@@ -501,3 +501,13 @@ Pinned comment: Read Matthew 6 in Scroll the Catholic Bible (link in bio).
 He begged Jesus to come. Then the news: "Your daughter is dead." One father went home to weep. One heard "Do not be afraid. You need only believe" and walked on with Him. And one saw Jesus take her by the hand: "Little girl, arise." 🕊️
 Pinned comment: Start every day with the Gospel in Ave Missal (link in bio).
 #Catholic #Mark5 #JairusDaughter #OnlyBelieve #TalithaKoumi #BibleVerse #CatholicTikTok
+
+## Day 51a — Under the Juniper Tree (1 Kings 19)
+Same desert, same exhaustion, same tree. One lay down and asked to die. One was fed by an angel, then went back to sleep. One ate, stood up, took his staff and walked by the strength of that food all the way to the mountain of God. ⛰️
+Pinned comment: Read 1 Kings 19 in Scroll the Catholic Bible (link in bio).
+#Catholic #1Kings19 #Elijah #BreadFromHeaven #Perseverance #BibleVerse #CatholicTikTok
+
+## Day 51b — Nicodemus by Night (John 3)
+He saw the fire where Jesus sat. One went back inside and shut the door. One lit a lamp and came to Him by night. One came by night too, and later carried myrrh and aloes to the cross in broad daylight. 🕯️
+Pinned comment: Come to Jesus in prayer every night with Ave – Catholic Prayer Lock (link in bio).
+#Catholic #John3 #Nicodemus #BornAgain #Courage #BibleVerse #CatholicTikTok

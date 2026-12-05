@@ -2464,3 +2464,52 @@ def moth(cr, x, y, t, s=1.0, alpha=1.0, color=INK):
         cr.move_to(x, y); cr.curve_to(x + sd * 9 * s, y - 10 * s * f, x + sd * 15 * s, y - 3 * s * f, x + sd * 4 * s, y + 2 * s)
         cr.close_path(); cr.fill()
     cr.save(); cr.translate(x, y); cr.scale(2.2 * s, 4.5 * s); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+
+
+# ---- Day 51 props ----
+def juniper_tree(cr, x, gy, h=190, s=1.0, sway=0.0, color=INK):
+    """Desert broom ('juniper') tree: a crooked trunk, a few bare branches and soft, ragged clumps of needles."""
+    cr.set_source_rgb(*color); cr.set_line_cap(cairo.LINE_CAP_ROUND)
+    fx, fy = x + 6 * s, gy - h * 0.40
+    cr.set_line_width(13 * s); cr.move_to(x, gy); cr.curve_to(x - 8 * s, gy - h * 0.15, x + 10 * s, gy - h * 0.26, fx, fy); cr.stroke()
+    tips = ((-86, -0.78), (-40, -0.95), (12, -0.98), (60, -0.90), (96, -0.70))
+    for k, (dx, dy) in enumerate(tips):
+        tx, ty = x + dx * s, gy + dy * h
+        cr.set_line_width(6 * s); cr.move_to(fx, fy)
+        cr.curve_to(fx + dx * 0.3 * s, fy - 24 * s, tx - dx * 0.2 * s, ty + 30 * s, tx, ty); cr.stroke()
+    # needle clumps: overlapping soft ellipses, ragged at the edge
+    for k, (dx, dy) in enumerate(tips):
+        sw = sway * 2.5 * math.sin(k * 1.7)
+        cx, cy = x + (dx + sw) * s, gy + dy * h - 6 * s
+        for j in range(9):
+            a = j * 2 * math.pi / 9 + k
+            rr = (20 + 6 * math.sin(j * 2.3 + k)) * s
+            ex, ey = cx + rr * math.cos(a), cy + 0.55 * rr * math.sin(a)
+            cr.save(); cr.translate(ex, ey); cr.rotate(a * 0.5); cr.scale(17 * s, 9 * s)
+            cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+        cr.save(); cr.translate(cx, cy); cr.scale(26 * s, 15 * s); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+
+
+def draped_cross(cr, x, gy, h=200, linen=1.0, sway=0.0, glow=0.0, color=INK):
+    """Empty cross with a white linen cloth hung over the crossbar (Good Friday / burial)."""
+    cross(cr, x, gy, h=h, glow=glow)
+    if linen <= 0: return
+    by = gy - h * 0.72; hw = h * 0.22
+    cr.set_source_rgba(0.99, 0.98, 0.95, linen)
+    cr.move_to(x - hw, by - 5)
+    cr.curve_to(x - hw * 0.4, by + 10, x + hw * 0.4, by + 10, x + hw, by - 5)
+    cr.line_to(x + hw * 0.55 + sway, by + h * 0.42)
+    cr.curve_to(x + hw * 0.2, by + h * 0.36, x - hw * 0.2, by + h * 0.40, x - hw * 0.55 + sway, by + h * 0.44)
+    cr.close_path(); cr.fill_preserve()
+    cr.set_source_rgba(*color, 0.55 * linen); cr.set_line_width(2); cr.stroke()
+
+
+def spice_jar(cr, x, y, s=1.0, color=INK):
+    """Tall alabaster-style jar of myrrh and aloes, carried in the arms; (x, y) = centre of its body."""
+    cr.save(); cr.translate(x, y); cr.scale(s, s); cr.set_source_rgb(*color)
+    cr.save(); cr.scale(17, 25); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+    cr.rectangle(-7, -34, 14, 12); cr.fill()
+    cr.save(); cr.translate(0, -36); cr.scale(11, 5); cr.arc(0, 0, 1, 0, 2 * math.pi); cr.restore(); cr.fill()
+    cr.set_source_rgb(*BG); cr.set_line_width(2)
+    cr.move_to(-14, -4); cr.line_to(14, -4); cr.stroke()
+    cr.restore()

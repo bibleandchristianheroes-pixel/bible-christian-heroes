@@ -505,19 +505,19 @@
       "day": "50b",
       "title": "Jairus' Daughter",
       "refs": "Mark 5:35, 5:36, 5:41"
+    },
+    {
+      "day": "51a",
+      "title": "Elijah Under the Juniper Tree",
+      "refs": "1 Kings 19:4, 19:6, 19:8"
+    },
+    {
+      "day": "51b",
+      "title": "Nicodemus by Night",
+      "refs": "John 12:43, 3:2, 19:39"
     }
   ],
   "queue": [
-    {
-      "title": "Elijah Under the Juniper Tree",
-      "refs": "1 Kings 19:4, 19:5, 19:8",
-      "idea": "three worn-out travellers in the desert / one gives up and lies down, one turns back / one is woken by an angel, eats the bread and walks on (JSON book name is 'I Kings')"
-    },
-    {
-      "title": "Nicodemus by Night",
-      "refs": "John 3:2, 3:3, 19:39",
-      "idea": "three men see Jesus teach by day / two stay away, one comes by night with a lamp / later he comes openly carrying myrrh and aloes (lamp, moon props)"
-    },
     {
       "title": "Go to the Ant",
       "refs": "Proverbs 6:6, 6:8, 6:8",
@@ -622,6 +622,16 @@
       "title": "Moses' Raised Hands",
       "refs": "Exodus 17:11, 17:12, 17:13",
       "idea": "a battle in the valley below a hill / one man raises his hands alone and lets them fall, one gives up and sits / two friends set a stone under him and hold up his arms till sunset, and the battle turns (rock_mound, sun props)"
+    },
+    {
+      "title": "The House Swept Clean",
+      "refs": "Luke 11:24, 11:25, 11:26",
+      "idea": "three men sweep their houses clean / one leaves it empty and the door open, one fills it with clutter / one sets a lamp and a cross inside and the room fills with light (broom, house, lamp)"
+    },
+    {
+      "title": "Abraham Looks at the Stars",
+      "refs": "Genesis 15:5, 15:6, Hebrews 11:8",
+      "idea": "three old men under the night sky / one won't look up, one counts a few and gives up / one gazes at the countless stars and believes, then sets out with his tent (stars, tent)"
     }
   ],
   "numbering": "Two videos per day: dayNNa and dayNNb (NN = day number, two digits). Next run makes the day after the last done[].day.",
